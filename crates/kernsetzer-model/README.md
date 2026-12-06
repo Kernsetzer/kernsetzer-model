@@ -1,6 +1,6 @@
 # kernsetzer-model
 
-The semantic document model of Kernsetzer, a
+The semantic document model of [Kernsetzer](https://kernsetzer.app/), a
 book-formatting app for self-publishing authors: chapters, paragraphs,
 emphasis, scene breaks, tables, front and back matter, the `.kernsetzer`
 project container, and typographic text normalization (smart quotes, dashes,
